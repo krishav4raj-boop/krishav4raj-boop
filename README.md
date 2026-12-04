@@ -1,52 +1,29 @@
-## Hi there 👋
-#I am KRISHAV RAJ
+# Hi, I'm Krishav Raj 👋
 
-## About Me
+B.Tech Computer Science & Engineering student at **KR Mangalam University** (Batch 2024–2028, Section F).
 
-- B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2024–28)
-
-- Currently learning: Linux shell scripting, Git/GitHub workflows, and Python
-
-- Interested in: [Cybersecurity / AI-ML / Full-Stack Development / Data Science]
+I am building practical foundations in programming, Linux, version control and software development. I am currently learning Python, Linux shell scripting, Git/GitHub workflows and REST API fundamentals.
 
 ## Technical Skills
 
-| Category | Technologies |
+| Category | Skills |
+|---|---|
+| Programming | Python (foundational) |
+| Systems | Linux command line, Bash fundamentals |
+| Developer tools | Git, GitHub, VS Code |
+| Web and data | HTML/CSS fundamentals, REST APIs, JSON, Markdown |
 
-|------------|-----------------------------------------------------|
+## Featured Project
 
-| Languages | Python (Beginner), Bash / Shell Scripting |
+- [DeveloperPortfolio](https://github.com/krishav4raj-boop/DeveloperPortfolio) — semester capstone covering Linux system documentation, Bash automation, REST API interaction, GitHub workflow, a learning roadmap and a portfolio website.
 
-| Tools | Git, GitHub, VS Code, Linux Terminal, Postman |
+## Current Focus
 
-| Concepts | File Systems, Process Management, REST APIs, Markdown |
+- Strengthening programming and problem-solving fundamentals.
+- Practising Linux commands, shell scripting and Git workflows.
+- Building small, well-documented projects and preparing for internship opportunities.
 
-## Featured Projects
+## Connect
 
-- [CSE103 Lab — LAB 3](https://github.com/[username]/cse103-lab-LAB3)
-
-Git workflows, API interaction, and Markdown documentation
-
-## Currently Working On
-
-- Semester 1 lab projects and building daily problem-solving habits
-
-## Connect With Me
-
-- LinkedIn : https://www.linkedin.com/in/krishav-raj-3a75b3431?utm_source=share_via&utm_content=profile&utm_medium=member_android
-
-- Email : 2601730210@krmu.edu.in
-<!--
-**krishav4raj-boop/krishav4raj-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- GitHub: [@krishav4raj-boop](https://github.com/krishav4raj-boop)
+- LinkedIn: [Krishav Raj](https://www.linkedin.com/in/krishav-raj-3a75b3431/)
